@@ -66,6 +66,7 @@ require("code_runner").setup({
 })
 
 vim.cmd([[
+set mouse=
 let g:vimtex_syntax_conceal_disable = 1
 filetype on
 filetype plugin on

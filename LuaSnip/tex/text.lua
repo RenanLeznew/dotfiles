@@ -870,7 +870,7 @@ Além disso, alguns textos em itálicos são clicáveis - normalmente, afim de f
     })
   ),
   s(
-    { trig = "(.)eev", regTrig = true, wordTrig = false },
+    { trig = "(.)wdg", regTrig = true, wordTrig = false },
     fmta([[<>\wedge ]], {
       f(function(_, snip)
         return snip.captures[1]

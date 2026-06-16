@@ -1,6 +1,7 @@
 return {
   {
     "gbprod/yanky.nvim",
+    lazy = false,
     dependencies = { "folke/snacks.nvim" },
     keys = {
       {

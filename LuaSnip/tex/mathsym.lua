@@ -759,13 +759,14 @@ return {
     { trig = "(.)dim", regTrig = true, wordTrig = false },
     fmta(
       [[
-      <>\mathrm{dim}(<>)
+      <>\mathrm{dim}_{<>}(<>)
     ]],
       {
         f(function(_, snip)
           return snip.captures[1]
         end),
         i(1),
+        i(2),
       }
     )
   ),
@@ -882,6 +883,35 @@ return {
     fmta(
       [[
       <>\mathrm{sgn}(<>)
+    ]],
+      {
+        f(function(_, snip)
+          return snip.captures[1]
+        end),
+        i(1),
+      }
+    )
+  ),
+
+  s(
+    { trig = "(.)gal", regTrig = true, wordTrig = false },
+    fmta(
+      [[
+      <>\mathrm{Gal}(<>)
+    ]],
+      {
+        f(function(_, snip)
+          return snip.captures[1]
+        end),
+        i(1),
+      }
+    )
+  ),
+  s(
+    { trig = "(.)ord", regTrig = true, wordTrig = false },
+    fmta(
+      [[
+      <>\mathrm{ord}(<>)
     ]],
       {
         f(function(_, snip)

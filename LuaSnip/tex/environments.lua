@@ -591,7 +591,7 @@ return {
   ),
 
   s(
-    { trig = "(.)bb%[", regTrig = true, wordTrig = false },
+    { trig = "(.)bbr", regTrig = true, wordTrig = false },
     fmta(
       [[
     <>\biggl[<>\biggr]
@@ -606,7 +606,7 @@ return {
   ),
 
   s(
-    { trig = "(.)bb%(", regTrig = true, wordTrig = false },
+    { trig = "(.)bbp", regTrig = true, wordTrig = false },
     fmta(
       [[
     <>\biggl(<>\biggr)
@@ -890,9 +890,11 @@ return {
     { trig = "(.)mint", regTrig = true, wordTrig = false },
     fmta(
       [[
-    \begin{minted}[bgcolor = <>, linenos=true, breakline]{<>}
+      \begin{listing}[H]
+    \begin{minted}[bgcolor = <>, linenos=true, breaklines]{<>}
     <>
     \end{minted}
+    \end{listing}
     ]],
       {
         i(1),

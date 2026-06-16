@@ -99,3 +99,6 @@ keymap.set("v", "<localleader>rv", ":<C-u>MoltenEvaluateVisual<CR>gv")
 keymap.set("n", "<localleader>os", ":noautocmd MoltenEnterOutput<CR>")
 keymap.set("n", "<localleader>os", ":MoltenHideOutput<CR>")
 keymap.set("n", "<localleader>md", ":MoltenDelete<CR>")
+
+-- Tuxedo
+keymap.set("n", "<leader>ut", "<cmd>Tuxedo<cr>")
