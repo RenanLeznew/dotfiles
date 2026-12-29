@@ -17,19 +17,6 @@ require("luasnip").config.set_config({
   update_events = "TextChanged,TextChangedI",
 })
 
-local lspconfig = require("lspconfig")
-
-lspconfig.texlab.setup({
-  -- Configuration options here
-  settings = {
-    latex = {
-      build = {
-        onSave = true, -- Auto-build on save if needed
-      },
-    },
-  },
-})
-
 -- Setup Code Runner
 
 require("code_runner").setup({

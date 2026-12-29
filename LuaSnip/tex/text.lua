@@ -277,7 +277,6 @@ return {
  % \usemintedstyle{native, vim, fruity, monokai} % (precisa de fundo escuro)
  % \usemintedstyle{emacs, manni, rrt, vs, colorful} % (precisa de fundo claro)
 
- \setcounter{section}{-1}
  \setlength{\parindent}{1.25cm}
  \setlength{\parskip}{0.2em}
  \onehalfspacing
@@ -322,7 +321,7 @@ return {
 
  \rfoot{Página \thepage \hspace{1pt} de \pageref{LastPage}}
 
- \geometry{a4paper, left=3cm, top=3cm, right=3cm, bottom=3cm}
+ \geometry{a4paper, left=3cm, top=3cm, right=2cm, bottom=2cm}
 
  \begin{document}
  \begin{figure}[ht]

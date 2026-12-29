@@ -14,22 +14,20 @@ return {
         "css-lsp",
       })
     end,
-    lsp = {
-      formatting = {
-        timeout_ms = 600000,
-      },
-    },
   },
+
   {
-    "hinell/lsp-timeout.nvim",
-    dependencies = { "neovim/nvim-lspconfig" },
-  },
-  require("lspconfig").texlab.setup({
-    settings = {
-      texlab = {
-        rootDirectory = "auto", -- Automatically find root directory
-        language = "portuguese", -- Language can be set to Portuguese in your LaTeX document
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        texlab = {
+          settings = {
+            texlab = {
+              language = "portuguese",
+            },
+          },
+        },
       },
     },
-  }),
+  },
 }

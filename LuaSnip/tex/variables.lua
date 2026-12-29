@@ -55,7 +55,6 @@ return {
     trig = "tt",
     dscr = "this snippet uses an input to create a \texttt latex mode",
     priority = 100,
-    snippetType = "autosnippet",
   }, fmt("\\texttt{<>}", { i(1) }, { delimiters = "<>" })),
 
   --E to the power of _
